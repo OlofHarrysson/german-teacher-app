@@ -1,0 +1,10 @@
+node_modules
+.git
+dist
+.env*
+.skybridge
+.agents
+.claude
+AGENTS.md
+skills-lock.json
+*.tsbuildinfo
